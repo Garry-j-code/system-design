@@ -4,6 +4,8 @@ Hey, welcome to the course. I hope this course provides a great learning experie
 
 _This course is also available on my [website](https://karanpratapsingh.com/courses/system-design) and as an ebook on [leanpub](https://leanpub.com/systemdesign). Please leave a ⭐ as motivation if this was helpful!_
 
+> **My notes:** [API & Real-Time Communication Methods guide](./api-real-time-communication-guide.md) (REST, GraphQL, gRPC, Long Polling, SSE, WebSockets)
+
 # Table of contents
 
 - **Getting Started**
